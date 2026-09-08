@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140002
+timestamp: 2026-09-08T08:13:32Z
+hostname: ubuntu
+---[user: getent passwd]---
+kanya959:x:1002:1004::/home/kanya959:/bin/sh
+---[group: getent group]---
+webteam:x:1004:
+---[user-in-group: id]---
+uid=1002(kanya959) gid=1004(webteam) groups=1004(webteam)
+---[file stat: home file mode/owner]---
+/root/report_6542.txt mode=640 owner=root group=root
+---[sshd effective config]---
+port 22
+permitrootlogin no
+passwordauthentication yes
+---[integrity]---
+sshd_sha256: 7d268183d6d3b2786c07713ffd659595a21f9aefb9557d9f87fa2d39114460eb
+===END LAB1 SUBMISSION===
